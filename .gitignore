@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Raw data — licence not verified yet, see README
+data/*.csv
+
+# Local MySQL dumps
+*.sql.gz
